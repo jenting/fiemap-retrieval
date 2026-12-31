@@ -1,6 +1,6 @@
 module github.com/jenting/fiemap
 
-go 1.23
+go 1.26.0
 
 require (
 	github.com/longhorn/sparse-tools v0.0.0-20211229004436-663d2f697e2a
@@ -9,5 +9,5 @@ require (
 
 require (
 	github.com/pkg/errors v0.9.1 // indirect
-	golang.org/x/sys v0.13.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
